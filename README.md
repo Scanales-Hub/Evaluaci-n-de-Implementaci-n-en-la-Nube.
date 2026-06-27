@@ -1,6 +1,6 @@
 # Evaluacion-de-Implementacion-en-la-Nube.
 
-Alumno: Sebastian Canales
+Alumnos: Sebastian Canales -- Alejandro Saavedra
 
 Desarrollo - Ítem 1: Servidor Linux
 
